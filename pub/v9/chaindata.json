@@ -27446,10 +27446,10 @@
         "symbol": "xx",
         "name": "xx",
         "coingeckoId": "xxcoin",
-        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xxcoin.webp"
+        "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/xx-network.svg"
       },
       "themeColor": "#0db9cb",
-      "blockExplorerUrls": [],
+      "blockExplorerUrls": ["https://explorer.xx.network", "https://xx.subscan.io"],
       "genesisHash": "0x50dd5d206917bf10502c68fb4d18a59fc8aa31586f4e8856b493e43544aa82aa",
       "platform": "polkadot",
       "chainName": "xx network",
@@ -27459,7 +27459,7 @@
       "chainspecQrUrl": "https://metadata.novasama.io/qr/xxnetwork_specs.png",
       "latestMetadataQrUrl": "https://metadata.novasama.io/qr/xxnetwork_metadata_latest.apng",
       "prefix": 55,
-      "rpcs": ["wss://rpc.xx.network/"],
+      "rpcs": ["wss://rpc.xx.network", "wss://xxnetwork-rpc.dwellir.com", "ws://localhost:63007"],
       "topology": {
         "type": "standalone"
       }
@@ -269955,7 +269955,7 @@
       "decimals": 9,
       "name": "XX Network",
       "coingeckoId": "xxcoin",
-      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/tokens/coingecko/xxcoin.webp",
+      "logo": "https://raw.githubusercontent.com/TalismanSociety/chaindata/main/assets/chains/xx-network.svg",
       "isDefault": true,
       "existentialDeposit": "1000000000"
     },
